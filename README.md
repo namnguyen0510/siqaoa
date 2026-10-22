@@ -40,9 +40,6 @@ siqaoa/
 run_study.py         the benchmark driver
 make_plots.py        every comparison figure, from a run directory
 calibrate_anchors.py where the endpoints of the ramp actually sit
-smoke_test.py        the small cell, end to end
-theory/              formal results, proofs and their numerical validation (see theory/README.md)
-tests/               113 tests: every backend vs Qiskit, every rule's equations, both tracks, calibration, reporting
 ```
 
 ## Install and run
