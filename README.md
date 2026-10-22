@@ -3,9 +3,9 @@
 Sampling-interpolation QAOA. Two protocols on the same instances, depths and metrics.
 
 **Optimised** — COBYLA on the 2p angles, warm started along an INTERP ladder.
+
 **Sampling** — S parameter sets drawn from a prior at p = 1, 2, 3, expanded to depth q by an
-interpolation rule. No cost function is optimised. The only circuits spent are the S used to
-score the S expanded schedules, and the best is reported.
+interpolation rule. 
 
 Before the benchmark, a **calibration phase** measures each cell's two endpoint scales on
 held-out instances and hands the result to the sampler. It is cached, so it is paid once per
