@@ -1,6 +1,6 @@
 # siQAOA
 
-Sampling-interpolation QAOA for MaxCut. Two protocols on the same instances, depths and metrics.
+Sampling-interpolation QAOA. Two protocols on the same instances, depths and metrics.
 
 **Optimised** — COBYLA on the 2p angles, warm started along an INTERP ladder.
 **Sampling** — S parameter sets drawn from a prior at p = 1, 2, 3, expanded to depth q by an
